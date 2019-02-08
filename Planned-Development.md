@@ -1,6 +1,5 @@
 ## Group Customization
 * Implement simple logo update for group branding
-* Solicit translations from community
 * Add time format i18n to language switching
 * Control LED color by either node, pilot, or team
 
@@ -22,7 +21,6 @@
 
 ## Calibration and Timing
 * Restore "auto-calibration" as option to seed node values
-* Consider per-node crossing tones
 * Further improve node accuracy (peak median)
 * Remote node integration (checkpoints/split times)
 
