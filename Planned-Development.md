@@ -19,15 +19,11 @@
 
 ## Calibration and Timing
 * Restore "auto-calibration" as option to seed node values
-* Further improve node accuracy (peak median)
-* Remote node integration (checkpoints/split times)
 
 
 ## Usability
 * Use HTTPS
-* Service Worker / Home screen install (requires HTTPS)
 * Offline review of event information (local caching of event data)
-* Duplicate existing data types (format, profile)
 * Multithreading for LED effects
 * Explore programming nodes directly from the pi
 
@@ -35,7 +31,6 @@
 ## General
 * Document new features
 * Provide build guide
-* Provide guidance on shielding
 * Update PCB design for node auto-select; fix jumper connections
 
 
