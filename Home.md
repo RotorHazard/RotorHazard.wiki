@@ -14,4 +14,4 @@ The AcroBaix Team has produced a series of videos in Spanish covering the timer,
 
 ## ET's RotorHazard Pages
 ET maintains information about the RotorHazard project, covering technical details and build notes.<br />
-http://www.etheli.com/rotorhazard/index.html
+http://www.etheli.com/rotorhazard
