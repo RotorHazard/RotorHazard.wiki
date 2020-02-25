@@ -1,10 +1,15 @@
 # Resources
 
-## Construction, Installation and basic usage tutorial
+## Installation and Setup Tool
+Paweł Fabiszewski developed a tool that can install or upgrade the server, flash the proper code to the nodes, and even help with network and Raspberry Pi setup tasks. Some wiring is required for node flashing.<br />
+[Full description and tutorial](https://www.instructables.com/id/RotorHazard-Updater/?fbclid=IwAR0d9w6a4B-tHQFbaKbMjtv1zfdtELCGmKbggA5IK6KKnB8VeXiQv170KaM)
+[Project GitHub Repository](https://github.com/szafranski/RH-ota)
+
+## Construction, Installation and Basic Usage Tutorial
 Dean Fourie covers hardware purchasing, PCB population, and software setup in this very detailed multi-page article. Dean also mantains pre-built SD-card image files for the latest stable and beta releases and makes them available for download.<br />
 [https://deanfourie.me/delta5-lap-timer/](https://deanfourie.me/delta5-lap-timer/)
 
-## Marshal Demonstration video
+## Marshal Demonstration Video
 Klaus Michael Schneider provides a video walkthrough of the Marshal page, explaining post-race recalibration and lap recovery.<br />
 [https://www.youtube.com/watch?v=xLMa-gRObHI](https://www.youtube.com/watch?v=xLMa-gRObHI)
 
