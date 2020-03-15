@@ -21,17 +21,9 @@
 * Restore "auto-calibration" as option to seed node values
 
 
-## Usability
-* Use HTTPS
-* Offline review of event information (local caching of event data)
-* Multithreading for LED effects
-* Explore programming nodes directly from the pi
-
-
 ## General
 * Document new features
 * Provide build guide
-* Update PCB design for node auto-select; fix jumper connections
 
 
 ## Possible
