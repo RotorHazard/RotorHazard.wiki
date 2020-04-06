@@ -1,4 +1,4 @@
-This specification provides for hardware-based flashing of node code via connections to Arduino RESET pins.
+This specification provides for hardware-based flashing of node code by disabling serial communications and standardizing connections to Arduino RESET pins. It is used only for GPIO-based nodes.
 
 ## Current specification (1.1)
 
