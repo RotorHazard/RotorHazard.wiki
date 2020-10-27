@@ -8,7 +8,7 @@ The current lap data object contains data of the pilot currently crossing.
 
 * `position` (str): rank in current race (1-8); "-" if undetermined
 * `callsign` (str): callsign as entered in RotorHazard database
-* `lap_number` (unsigned int or null): current lap count; null at race start, "HS"* for hole shot time
+* `lap_number` (str): current lap count; empty at race start, "HS"* for hole shot time
 * `last_lap_time` (str): formatted time* of most recently completed lap; or time of hole shot if lap=0
 * `total_time` (str): formatted race clock* at time of most recently completed crossing
 * `total_time_laps` (str): formatted total time* of counted laps (excludes hole shot time)
@@ -23,7 +23,7 @@ The next rank split data object contains information about the pilot that occupi
 * `position` (str): rank in current race (1-8); "-" if undetermined
 * `callsign` (str): callsign as entered in RotorHazard database
 * `split_time` (str): formatted time difference* from current crossing pilot
-* `lap_number` (unsigned int or null): current lap count; null at race start, "HS"* for hole shot time
+* `lap_number` (str): current lap count; empty at race start, "HS"* for hole shot time
 * `last_lap_time` (str): formatted time* of most recently completed lap; or time of hole shot if lap=0
 * `total_time` (str): formatted race clock* at time of most recently completed crossing
 
@@ -34,7 +34,7 @@ The first rank split data object contains information about the pilot that occup
 * `position` (str): rank in current race (1-8); "-" if undetermined
 * `callsign` (str): callsign as entered in RotorHazard database
 * `split_time` (str): formatted time difference* from current crossing pilot
-* `lap_number` (unsigned int or null): current lap count; null at race start, "HS"* for hole shot time
+* `lap_number` (str): current lap count; empty at race start, "HS"* for hole shot time
 * `last_lap_time` (str): formatted time* of most recently completed lap; or time of hole shot if lap=0
 * `total_time` (str): formatted race clock* at time of most recently completed crossing
 
