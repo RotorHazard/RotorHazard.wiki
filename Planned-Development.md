@@ -9,21 +9,12 @@
 * Expose race format details to spectators
 * Sort heat selector by class (optgroup)
 * Add "None" heat for open practice
-* Improve heat slot defaults
-* Implement more win conditions
-* Countdown until race begins (separate from staging time)
 * Expand event statistics (total rounds flown)
 * Provide individual pilot statistics
-* Improve team racing options (name, win conditions)
 
 
 ## Calibration and Timing
 * Restore "auto-calibration" as option to seed node values
-
-
-## General
-* Document new features
-* Provide build guide
 
 
 ## Possible
