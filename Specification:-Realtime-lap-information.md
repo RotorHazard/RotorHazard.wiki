@@ -1,8 +1,14 @@
 This specification provides a protocol for realtime lap information, intended to be published to individual pilot's OSD through VRx Control.
 
-## Current specification (0.1; under active development)
+## Current specification (0.2; under active development)
 
-### Current Lap Data Object
+### `race` Race Data Object
+
+The race data object contains information about the race that is important to the interpretation of other data.
+
+* `win_condition` (int): Win condition of the active race format, as enumerated in [RHRace.WinCondition](https://github.com/RotorHazard/RotorHazard/blob/master/src/server/RHRace.py)
+
+### `current` Current Lap Data Object
 
 The current lap data object contains data of the pilot currently crossing.
 
@@ -14,9 +20,8 @@ The current lap data object contains data of the pilot currently crossing.
 * `total_time_laps` (str): formatted total time* of counted laps (excludes hole shot time)
 * `consecutives` (str): formatted total time* of best 3 consecutive laps together
 * `is_best_lap` (boolean): true if this lap is pilot's personal best during this race, false otherwise or for hole shot
-* `win_condition` (int): Win condition of the active race format, as enumerated in [RHRace.WinCondition](https://github.com/RotorHazard/RotorHazard/blob/master/src/server/RHRace.py)
 
-### Next Rank Split Data Object
+### `next_rank` Next Rank Split Data Object
 
 The next rank split data object contains information about the pilot that occupies the next higher rank at the time of crossing.
 
@@ -27,7 +32,7 @@ The next rank split data object contains information about the pilot that occupi
 * `last_lap_time` (str): formatted time* of most recently completed lap; or time of hole shot if lap=0
 * `total_time` (str): formatted race clock* at time of most recently completed crossing
 
-### First Rank Split Data Object
+### `first_rank` First Rank Split Data Object
 
 The first rank split data object contains information about the pilot that occupies the highest rank (1) at the time of crossing.
 
