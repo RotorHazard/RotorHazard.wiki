@@ -5,6 +5,7 @@ The main caveat is that the build can take 20+ minutes to complete.  I've posted
 For Python 3.8.7:
 ```
 wget http://www.rotorhazard.com/files/python/python-3.8.7_etRPiBuild_20210108.tar.gz
+tar -xzf python-3.8.7_etRPiBuild_20210108.tar.gz
 cd Python-3.8.7
 sudo make altinstall
 ```
@@ -13,6 +14,7 @@ To verify the installation, run:  `python3.8 --version`
 For Python 3.9.1:
 ```
 wget http://www.rotorhazard.com/files/python/python-3.9.1_etRPiBuild_20210108.tar.gz
+tar -xzf python-3.9.1_etRPiBuild_20210108.tar.gz
 cd Python-3.9.1
 sudo make altinstall
 ```
