@@ -1,6 +1,6 @@
 This specification provides a protocol for realtime lap information, intended to be published to individual pilot's OSD through VRx Control.
 
-## Current specification (0.4; under active development)
+## Current specification (0.5; under active development)
 
 ### `race` Race Data Object
 
@@ -13,13 +13,13 @@ The race data object contains information about the race that is important to th
 The current lap data object contains data of the pilot currently crossing.
 
 * `seat` (int): seat number (1-16) for pilot that holds this position
-* `position` (str): rank in current race; "-" if undetermined
+* `position` (null|int): rank (1-16) in current race; null if undetermined
 * `callsign` (str): callsign as entered in RotorHazard database
 * `lap_number` (null|int): current lap count; null at race start, 0 for hole shot time
 * `last_lap_time` (int): time of most recently completed lap in milliseconds; or time of hole shot if lap=0
 * `total_time` (int): race clock in milliseconds at time of most recently completed crossing
 * `total_time_laps` (int): total time in milliseconds of counted laps (excludes hole shot time)
-* `consecutives` (int): total time in milliseconds of best 3 consecutive laps together
+* `consecutives` (null|int): total time in milliseconds of best 3 consecutive laps together
 * `is_best_lap` (boolean): true if this lap is pilot's personal best during this race, false otherwise or for hole shot
 
 ### `next_rank` Next Rank Split Data Object
@@ -27,11 +27,11 @@ The current lap data object contains data of the pilot currently crossing.
 The next rank split data object contains information about the pilot that occupies the next higher rank at the time of crossing.
 
 * `seat` (int): seat number (1-16) for pilot that holds this position
-* `position` (str): rank in current race; "-" if undetermined
+* `position` (null|int): rank (1-16) in current race; null if undetermined
 * `callsign` (str): callsign as entered in RotorHazard database
 * `split_time` (int): time difference in milliseconds from current crossing pilot
 * `lap_number` (null|int): current lap count; null at race start, 0 for hole shot time
-* `last_lap_time` (int): time in milliseconds of most recently completed lap; or time of hole shot if lap=0
+* `last_lap_time` (null|int): time in milliseconds of most recently completed lap; time of hole shot if lap=0; null at race start
 * `total_time` (int): race clock in milliseconds at time of most recently completed crossing
 
 ### `first_rank` First Rank Split Data Object
@@ -39,11 +39,11 @@ The next rank split data object contains information about the pilot that occupi
 The first rank split data object contains information about the pilot that occupies the highest rank (1) at the time of crossing.
 
 * `seat` (int): seat number (1-16) for pilot that holds this position
-* `position` (str): rank in current race (1-16); "-" if undetermined
+* `position` (null|int): rank (1-16) in current race; null if undetermined
 * `callsign` (str): callsign as entered in RotorHazard database
 * `split_time` (int): formatted time difference* from current crossing pilot
 * `lap_number` (null|int): current lap count; null at race start, 0 for hole shot time
-* `last_lap_time` (int): time in milliseconds of most recently completed lap; or time of hole shot if lap=0
+* `last_lap_time` (null|int): time in milliseconds of most recently completed lap; time of hole shot if lap=0; null at race start
 * `total_time` (int): race clock in milliseconds at time of most recently completed crossing
 
 ## Usage Notes
