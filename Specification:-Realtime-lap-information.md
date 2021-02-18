@@ -12,6 +12,7 @@ The race data object contains information about the race that is important to th
 
 The current lap data object contains data of the pilot currently crossing.
 
+* `seat` (int): seat number (1-16) for pilot that holds this position
 * `position` (str): rank in current race; "-" if undetermined
 * `callsign` (str): callsign as entered in RotorHazard database
 * `lap_number` (null|int): current lap count; null at race start, 0 for hole shot time
@@ -25,6 +26,7 @@ The current lap data object contains data of the pilot currently crossing.
 
 The next rank split data object contains information about the pilot that occupies the next higher rank at the time of crossing.
 
+* `seat` (int): seat number (1-16) for pilot that holds this position
 * `position` (str): rank in current race; "-" if undetermined
 * `callsign` (str): callsign as entered in RotorHazard database
 * `split_time` (int): time difference in milliseconds from current crossing pilot
@@ -36,7 +38,8 @@ The next rank split data object contains information about the pilot that occupi
 
 The first rank split data object contains information about the pilot that occupies the highest rank (1) at the time of crossing.
 
-* `position` (str): rank in current race (1-8); "-" if undetermined
+* `seat` (int): seat number (1-16) for pilot that holds this position
+* `position` (str): rank in current race (1-16); "-" if undetermined
 * `callsign` (str): callsign as entered in RotorHazard database
 * `split_time` (int): formatted time difference* from current crossing pilot
 * `lap_number` (null|int): current lap count; null at race start, 0 for hole shot time
