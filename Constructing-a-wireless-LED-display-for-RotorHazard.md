@@ -21,7 +21,7 @@
 
 ## Assembly
 
-* Construct case as desired. Using PVC and leaving "T" connectors open toward the bottom allows for using leftover PVC pipe to create an elevated stand. Affix panel into case. On panel linked above, writing will be upside-down if mounted upright, but this can be corrected in software configuration.
+* Construct case as desired. Using PVC and leaving "T" connectors open toward the bottom allows for using leftover PVC pipe to create an elevated stand. Affix panel into case. (Panel rotation can later be accounted for with software configuration.)
 * Solder USB connector either directly to panel 5V and GND, or to a JST SM connector. See (USB A Pinout)[https://en.wikipedia.org/wiki/USB#/media/File:USB.svg] for proper wiring. If using a JST SM connector, removing the signal wire from the connector is recommended.
 * Connect the Pi Zero W to the signal and ground of LED panel. Use [GPIO10 on the Pi Zero W](https://www.raspberrypi.org/documentation/usage/gpio/) for the signal wire. You can use a JST SM connector for this or solder directly. If using a JST SM connector, removing the 5V wire from the connector is recommended.
 * To operate, plug in panel and Pi Zero W to USB power bank.
@@ -46,3 +46,4 @@ Using [RH-OTA](https://github.com/szafranski/RH-ota) can greatly simplify the Ro
 ## Notes
 * Currently, even if you do not connect hardware, enabling LEDs on the primary timer will enable additional options such as per-pilot colors.
 * A small number of effects may not behave as intended on the remote display. For example, the `RSSI Graph` effect displays the RSSI of nodes that are directly connected. As there are none, it will not produce any output on a remote display.
+* Effects may not be perfectly synchronized with the primary timer. Hard-wiring LEDs instead is recommended when used as a race start signal.
