@@ -1,3 +1,10 @@
+# Primary Documentation Location
+For instructions on how to build and operate the current version of RotorHazard, follow the [Documentation](https://github.com/RotorHazard/RotorHazard/releases/latest#documentation) link on the [lastest-release page](https://github.com/RotorHazard/RotorHazard/releases/latest).
+
+See the [RotorHazard Build Resources](https://github.com/RotorHazard/RotorHazard/blob/main/resources/README.md) page for information on race-timer circuit boards and 3D-printable cases.
+
+This wiki contains some resources that have not yet been merged into the main documentation that may still be of use, but is not necessarily up to date.
+
 # Resources
 
 ## Installation and Setup Tool
