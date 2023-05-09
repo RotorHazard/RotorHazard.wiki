@@ -1,18 +1,18 @@
 This specification provides a protocol for realtime lap information, intended to be published to individual pilot's OSD through VRx Control.
 
-## Current specification (0.6; under active development)
+## Current specification (0.7; under active development)
 
 ### `race` Race Data Object
 
 The race data object contains information about the race that may be important to the interpretation of other data.
 
-* `total_pilots` (int): Total number of pilots in the race
-* `lap_max` (null|int): Lap count cap (for fixed-lap-count races)
-* `consecutives_base` (int): Number of laps from which the `consecutives` value is determined
-* `win_condition` (int): Win condition of the active race format, as enumerated in [RHRace.WinCondition](https://github.com/RotorHazard/RotorHazard/blob/master/src/server/RHRace.py)
+* `total_pilots` (int): total number of pilots in the race
+* `lap_max` (null|int): lap count cap (for fixed-lap-count races)
+* `consecutives_base` (int): maximum number of laps from which the `consecutives` value may be determined
+* `win_condition` (int): win condition of the active race format, as enumerated in [RHRace.WinCondition](https://github.com/RotorHazard/RotorHazard/blob/master/src/server/RHRace.py)
 * `best_lap` (int): total time in milliseconds of best race (or course) lap
-* `best_lap_callsign` (str): Callsign of pilot holding `best_lap` record
-* `split_count` (int): Number of split timers configured for this race
+* `best_lap_callsign` (str): callsign of pilot holding `best_lap` record
+* `split_count` (int): number of split timers configured for this race
 
 ### `current` Current Lap Data Object
 
@@ -27,6 +27,7 @@ The current lap data object contains data of the pilot currently crossing.
 * `total_time` (int): race clock in milliseconds at time of most recently completed crossing
 * `total_time_laps` (int): total time in milliseconds of counted laps (excludes hole shot time)
 * `consecutives` (null|int): total time in milliseconds of best N consecutive laps together
+* `consecutives_base` (int): number of laps from which the `consecutives` value is determined
 * `is_best` (boolean): true if this lap is pilot's personal best during this race, false otherwise or for hole shot
 
 ### `next_rank` Next Rank Data Object
@@ -57,8 +58,10 @@ The first rank data object contains information about the pilot that occupies th
 
 ## Usage Notes
 
-* The next rank and first rank objects may not be delivered (object is null) if they are invalid; for example, pilot occupies highest rank
+* The next rank and first rank objects may not be delivered (object is null) if they are invalid; for example, pilot occupies lowest or highest rank
 * Differences against the next rank SHOULD be prepended with a positive sign: "+1:23.456"
 * Differences against the following pilot become available when that pilot crosses. Should this information be desired, implementers must read all crossing events to determine when a matching result is received in the Next Rank data object. The following pilot's difference is the `diff_time` in the Next Rank  data object.
 * Differences against the following rank SHOULD be prepended with a negative sign: "-1:23.456"
+* The result's `consecutives_base` MAY be displayed alongside the `consecutives` value if it matches the race's `consecutives_base`: "3/1:23.456"
+* The result's `consecutives_base` SHOULD be displayed alongside the `consecutives` value if it is lower than the race's `consecutives_base`: "2/1:23.456"
 * Win conditions often change what information is important to pilots. Implementers should consider revising the display based on this value.
