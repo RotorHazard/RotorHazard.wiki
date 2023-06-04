@@ -1,4 +1,4 @@
-An external WiFi dongle can be useful for having a good WiFi connection when the timer is in a shielded enclosure.  Cheap Realtek-8812BU-based dongles like this one can work well:
+An external WiFi dongle can be useful for having a good WiFi connection when the timer is in a shielded enclosure.  Cheap Realtek-8812BU-based dongles like this one can work:
 
 1200Mbps Wireless USB Wifi Adapter Dongle Dual Band 2.4G/5GHz W/Antenna 802.11AC<br>
 https://www.ebay.com/itm/383287842207
