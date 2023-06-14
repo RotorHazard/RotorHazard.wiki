@@ -19,3 +19,7 @@ cd 88x2bu-20210702
 sudo sh install-driver.sh
 ```
 One thing to be aware of is the RF signal from our UAV video transmitters and R/C controllers can interfere with the WiFi signals.  If you have administrator access to the router you're connecting too, you can configure the router to use a frequency that is outside of the ranges that our R/C equipment uses (for instance 5.2GHz channel 40).
+
+Update:  There can be issues when trying to use this driver with the newer 64-bit versions of Raspberry Pi OS (with the failure message "Your kernel header files aren't properly installed"); see [issue #136 here](https://github.com/morrownr/88x2bu-20210702/issues/136) for info.  What worked for me was to do a fresh install using the '[2023-02-21-raspios-bullseye-arm64.img.xz](https://downloads.raspberrypi.org/raspios_arm64/images/raspios_arm64-2023-02-22/2023-02-21-raspios-bullseye-arm64.img.xz) image, do "sudo apt update && sudo apt upgrade" to update the OS, and then installation of the '88x2bu-20210702' driver worked (in 64-bit mode).
+
+The alternate fix is to configure the OS to run in 32-bit mode by adding "arm_64bit=0" to the "/boot/config.txt" file -- after doing that and rebooting, the installation of the '88x2bu-20210702' driver should work.
