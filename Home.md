@@ -12,6 +12,10 @@ Paweł Fabiszewski developed a tool that can install or upgrade the server, flas
 [Full description and tutorial](https://www.instructables.com/id/RotorHazard-Updater/?fbclid=IwAR0d9w6a4B-tHQFbaKbMjtv1zfdtELCGmKbggA5IK6KKnB8VeXiQv170KaM)<br />
 [Project GitHub Repository](https://github.com/szafranski/RH-ota)
 
+## Alternate Installation Script
+Aaron Smith has a script which can be added to your SD card immediately after flashing, before inserting in the Pi, which will install RH on first boot. <br />
+[Install Script Github Repository](https://github.com/Aaronsss/RH-Setup)
+
 ## Construction, Installation and Basic Usage Tutorial
 Dean Fourie covers hardware purchasing, PCB population, and software setup in this very detailed multi-page article. Dean also mantains pre-built SD-card image files for the latest stable and beta releases and makes them available for download.<br />
 [https://deanfourie.me/delta5-lap-timer/](https://deanfourie.me/delta5-lap-timer/)
