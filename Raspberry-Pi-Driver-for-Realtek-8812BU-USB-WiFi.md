@@ -12,7 +12,6 @@ https://github.com/morrownr/88x2bu-20210702
 
 There are installation instructions in that GitHub repository.  I found that it boiled down to doing these commands:
 ```
-sudo apt update && sudo apt upgrade
 sudo apt install -y raspberrypi-kernel-headers build-essential bc dkms git
 git clone https://github.com/morrownr/88x2bu-20210702.git
 cd 88x2bu-20210702
