@@ -32,6 +32,6 @@ The AcroBaix Team has produced a series of videos in Spanish covering the timer,
 ET maintains information about the RotorHazard project, covering technical details and build notes.<br />
 http://www.etheli.com/rotorhazard
 
-##Testing RX5808 utility
-An app for Arduino Nano or STM32 Blue Pill board to troubleshoot the RX5808 modules inside your Timer box, especially for testing if the "SPI mod" has been made and the RX5808 module is working.
+## Testing RX5808 utility
+An app for Arduino Nano or STM32 Blue Pill board to troubleshoot the RX5808 modules inside your Timer box, especially for testing if the "SPI mod" has been made and the RX5808 module is working.<br />
 https://github.com/martinglass/Testing-RX5808-module
