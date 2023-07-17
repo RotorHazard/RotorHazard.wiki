@@ -1,6 +1,6 @@
-## As folks find alternate sources for parts for timer PCB builds, they can note them with links here
+As folks find alternate sources for parts for timer PCB builds, they can note them with links here
 
-### S32_BPill PCB
+S32_BPill PCB
 
 RA1: Resistor Networks & Arrays 10pins 100Kohms Bussed
  ----
