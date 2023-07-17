@@ -17,3 +17,10 @@ Panel Mount XT60:
 Mill-Max Low-Profile Sockets CONN RCPT 36POS 0.1 GOLD PCB 801-93-036-10-012000:
 * https://www.mouser.com/ProductDetail/Mill-Max/801-93-036-10-012000?qs=WZRMhwwaLl%2F7W%252BkSMqBETQ%3D%3D
 * https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/801-93-036-10-012000/265935
+
+***
+
+Here's a kit that has a bunch of various-sized headers:
+
+Glarks 120Pcs 2.54mm Straight Single Row PCB Board Female Pin Header Socket Connector Strip Assortment Kit for Arduino Prototype Shield(Single Row)  $12.89
+* https://www.amazon.com/Glarks-Straight-Connector-Assortment-Prototype/dp/B076GZXW3Z
