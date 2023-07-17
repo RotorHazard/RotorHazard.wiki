@@ -10,8 +10,21 @@ Main PCB:
 BZ1 - 12v Buzzer:
 * Amazon: https://www.amazon.com/GFORTUN-Terminals-Electronic-Continuous-Industrial/dp/B0716FD838/ref=sr_1_1?keywords=12mm+buzzer&qid=1689488163&sr=8-1
 
-C1, C2 - Capacitor 0.1uF 50v X7R
-* Ebay: 
+C1, C2 - Capacitor 0.1uF 50v X7R:
+* Ebay: https://www.ebay.com/itm/321879545278?hash=item4af18415be:g:i10AAOSwBt5ZJIOU&amdata=enc%3AAQAIAAAA4I4OZTY9%2BXPFTb14aU5M2Wo1eQ3tldkV6J9q3esF9S5ORF7IOx7IZJyiH3JLyQ7jRdBCY0q7ans0swqiFYpBvja%2FPKR3cSk1l1rsIQuojO78%2BZmvhP7zgeP0fb%2Fh%2BUAregTxzzjeUSqlMXWZ0VVxBBkn7ciJXcPMqDidk1rWNpuSdy5LeadoTWgvWxgNKO%2FWCbDb9rkNeSJJIQd2qFB75bmKQoW2rvcHEcoauHo%2FTA31eG4qBl6UT6gCSvmXliF2FJZ0ZFzJ6vfmFEMk%2FZbLHrgSonKPAA2FCWQDCuXvvFo9%7Ctkp%3ABk9SR6Kox-OsYg
+
+D1 - Axial 0.4 Diode:
+* Amazon: https://www.amazon.com/gp/product/B008UG1492/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+J1, J2, J3, J5, J6, J8, J9, J10, JP1, JP2 - Male Headers (various lengths): 
+* Amazon: https://www.amazon.com/gp/product/B07PKKY8BX/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+J4, U9, U11, U14 - Female Headers (various lengths):
+* Amazon: https://www.amazon.com/gp/product/B07CGGSDWF/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+J7 - 40 Pin Raspberry Pi socket
+* Amazon: https://www.amazon.com/gp/product/B00VGDUFK0/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
 
 RA1: Resistor Networks & Arrays 10pins 100Kohms Bussed:
 * Mouser 652-4610X-1LF-100K / 4610X-101-104LF: https://www.mouser.com/ProductDetail/Bourns/4610X-101-104LF?qs=sGAEpiMZZMvrmc6UYKmaNWZq5LK2CquH8Ch17mVAQEE%3D
