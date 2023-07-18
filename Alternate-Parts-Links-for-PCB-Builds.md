@@ -102,9 +102,6 @@ U1, U2, U3, U4, U5, U6, U7, U8 - Right Angle Headers:
 
 ### S32_BPill Case
 
-Copper Tape:
-* Amazon : https://www.amazon.com/gp/product/B0C1442K27
-
 Lid Magnets - 3/16" dia. x 1/32" thick:
 * K&J Magnetics: https://www.kjmagnetics.com/proddetail.asp?prod=D301-N52
 
@@ -150,4 +147,5 @@ XT60 Bulkhead:
 40mm 5v Fans with black metal grille: 
 * Amazon: https://www.amazon.com/gp/product/B08R1CXGCJ
 
-
+Copper Tape:
+* Amazon : https://www.amazon.com/gp/product/B0C1442K27
