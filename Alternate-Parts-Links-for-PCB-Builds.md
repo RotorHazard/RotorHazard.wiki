@@ -16,19 +16,11 @@ C1, C2 - Capacitor 0.1uF 50v X7R:
 D1 - Axial 0.4 Diode:
 * Amazon: https://www.amazon.com/gp/product/B008UG1492/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
-J1, J2, J3, J5, J6, J8, J9, J10, JP1, JP2 - Male Headers (various lengths): 
+J1, J2, J3, J5, J6, J8, J9, J10, J11, J12, J13, J14, JP1, JP2 - Male Headers (various lengths): 
 * Amazon: https://www.amazon.com/gp/product/B07PKKY8BX/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
 J4, U9, U11, U14 - Female Headers (various lengths):
 * Amazon: https://www.amazon.com/gp/product/B07CGGSDWF/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
-
-J7 - 40 Pin Raspberry Pi socket
-* Amazon: https://www.amazon.com/gp/product/B00VGDUFK0/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
-
-
-RA1: Resistor Networks & Arrays 10pins 100Kohms Bussed:
-* Mouser 652-4610X-1LF-100K / 4610X-101-104LF: https://www.mouser.com/ProductDetail/Bourns/4610X-101-104LF?qs=sGAEpiMZZMvrmc6UYKmaNWZq5LK2CquH8Ch17mVAQEE%3D
-* L101C104 9 BUSSED 100K RESISTOR ARRAY NETWORK W/COMMON 10 SIP (Qty 5): https://www.ebay.com/itm/312509260481
 
 Mill-Max Low-Profile Sockets CONN RCPT 36POS 0.1 GOLD PCB 801-93-036-10-012000:
 * https://www.mouser.com/ProductDetail/Mill-Max/801-93-036-10-012000?qs=WZRMhwwaLl%2F7W%252BkSMqBETQ%3D%3D
@@ -38,6 +30,28 @@ Here's a kit that has a bunch of various-sized headers:
 
 Glarks 120Pcs 2.54mm Straight Single Row PCB Board Female Pin Header Socket Connector Strip Assortment Kit for Arduino Prototype Shield(Single Row)  $12.89
 * https://www.amazon.com/Glarks-Straight-Connector-Assortment-Prototype/dp/B076GZXW3Z
+
+J7 - 40 Pin Raspberry Pi socket:
+* Amazon: https://www.amazon.com/gp/product/B00VGDUFK0/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+J15 - XT30 Male + Female:
+* Amazon: https://www.amazon.com/gp/product/B0875MBLNH/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+LED1 - See Case section below:
+
+R1, R2, R3 - Carbon Film Resistors 5% 1/4W:
+* Amazon: https://www.amazon.com/AUCHOICE-Resistors-Assortment-Electrical-Electronics/dp/B09PQMYKV4/ref=sr_1_2?keywords=carbon%2Bfilm%2Bresistors%2B5%25&qid=1689638059&sr=8-2&th=1
+
+R4, R5 - Metal Film Resistors 1/4w 1%:
+* Amazon: https://www.amazon.com/BOJACK-Resistor-Ohm-5-6M-Resistors-Assortment/dp/B07P3MFG5D/ref=sr_1_1?crid=2X7PJXNKURM8&keywords=metal+film+resistors+1%2F4w+1%25&qid=1689638444&s=industrial&sprefix=metal+film+resistors+1%2F4w+1%25%2Cindustrial%2C94&sr=1-1
+
+RA1: Resistor Networks & Arrays 10pins 100Kohms Bussed:
+* Mouser: 652-4610X-1LF-100K / 4610X-101-104LF: https://www.mouser.com/ProductDetail/Bourns/4610X-101-104LF?qs=sGAEpiMZZMvrmc6UYKmaNWZq5LK2CquH8Ch17mVAQEE%3D
+* Ebay: L101C104 9 BUSSED 100K RESISTOR ARRAY NETWORK W/COMMON 10 SIP (Qty 5): https://www.ebay.com/itm/312509260481
+
+U9: Temp, Humidity, and Pressure Sensor:
+* Amazon: https://www.amazon.com/Onyehn-Temperature-Humidity-Barometric-Pressure/dp/B07KR24P6P/
+
 
 
 
@@ -53,7 +67,13 @@ Node PCB:
 RX5808:
 * Ebay: https://www.ebay.com/itm/364213088802
 
+U1, U2, U3, U4, U5, U6, U7, U8 - Right Angle Headers: 
+* https://www.amazon.com/gp/product/B07M88GRHG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
 ### Case
+
+LED1 - LED color of preference:
+* https://www.amazon.com/gp/product/B073QMYKDM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
 Panel Mount XT60:
 * https://www.amazon.com/XT60E-M-Mountable-Connector-Models-Multicopter/dp/B07YJMCDC3
