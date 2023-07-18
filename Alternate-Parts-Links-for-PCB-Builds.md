@@ -18,15 +18,15 @@ Main PCB:
 * Tiny's LEDS: https://tinysleds.com/products/rotorhazard-s32_bpill-main-pcb
 
 BZ1 - 5V Active Buzzer:
-* Amazon: https://www.amazon.com/GFORTUN-Terminals-Electronic-Continuous-Industrial/dp/B0716FD838
 * eBay: https://www.ebay.com/itm/283973379265
+* Amazon: https://www.amazon.com/GFORTUN-Terminals-Electronic-Continuous-Industrial/dp/B0716FD838
 
 C1, C2 - Capacitor 0.1uF 50v X7R:
 * eBay: https://www.ebay.com/itm/321879545278
 
 D1 - Axial 0.4 Diode:
-* Amazon: https://www.amazon.com/gp/product/B008UG1492
 * eBay: https://www.ebay.com/itm/124619885737
+* Amazon: https://www.amazon.com/gp/product/B008UG1492
 
 J1, J2, J3, J5, J6, J8, J9, J10, J11, J12, J13, J14, JP1, JP2 - Male Headers (various lengths): 
 * Amazon: https://www.amazon.com/gp/product/B07PKKY8BX
@@ -41,7 +41,8 @@ U1, U2, U3, U4, U5, U6, U7, U8 - Low Profile Sockets: (you can just use the abov
 Header Multi Pack:
 * Amazon: https://www.amazon.com/Glarks-Straight-Connector-Assortment-Prototype/dp/B076GZXW3Z
 
-J7 - 40 Pin Raspberry Pi socket:
+J7 - 40-Pin Raspberry Pi socket:
+* eBay: https://www.ebay.com/itm/292990959297
 * Amazon: https://www.amazon.com/gp/product/B00VGDUFK0
 
 J15 - XT30 Male + Female:
@@ -56,8 +57,8 @@ R4, R5 - Metal Film Resistors 1/4w 1%:
 * Amazon: https://www.amazon.com/BOJACK-Resistor-Ohm-5-6M-Resistors-Assortment/dp/B07P3MFG5D/ref=sr_1_1?crid=2X7PJXNKURM8&keywords=metal+film+resistors+1%2F4w+1%25&qid=1689638444&s=industrial&sprefix=metal+film+resistors+1%2F4w+1%25%2Cindustrial%2C94&sr=1-1
 
 RA1: Resistor Networks & Arrays 10pins 100Kohms Bussed:
+* eBay: L101C104 9 BUSSED 100K RESISTOR ARRAY NETWORK W/COMMON 10 SIP (Qty 5): https://www.ebay.com/itm/312509260481
 * Mouser: 652-4610X-1LF-100K / 4610X-101-104LF: https://www.mouser.com/ProductDetail/Bourns/4610X-101-104LF?qs=sGAEpiMZZMvrmc6UYKmaNWZq5LK2CquH8Ch17mVAQEE%3D
-* Ebay: L101C104 9 BUSSED 100K RESISTOR ARRAY NETWORK W/COMMON 10 SIP (Qty 5): https://www.ebay.com/itm/312509260481
 
 U9: Temp, Humidity, and Pressure Sensor:
 * Amazon: https://www.amazon.com/Onyehn-Temperature-Humidity-Barometric-Pressure/dp/B07KR24P6P/
