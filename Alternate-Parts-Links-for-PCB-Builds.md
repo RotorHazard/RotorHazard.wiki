@@ -18,20 +18,20 @@ Main PCB:
 * Tiny's LEDS: https://tinysleds.com/products/rotorhazard-s32_bpill-main-pcb
 
 BZ1 - 5V Active Buzzer:
-* Amazon: https://www.amazon.com/GFORTUN-Terminals-Electronic-Continuous-Industrial/dp/B0716FD838/ref=sr_1_1?keywords=12mm+buzzer&qid=1689488163&sr=8-1
+* Amazon: https://www.amazon.com/GFORTUN-Terminals-Electronic-Continuous-Industrial/dp/B0716FD838
 * eBay: https://www.ebay.com/itm/283973379265
 
 C1, C2 - Capacitor 0.1uF 50v X7R:
 * eBay: https://www.ebay.com/itm/321879545278
 
 D1 - Axial 0.4 Diode:
-* Amazon: https://www.amazon.com/gp/product/B008UG1492/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B008UG1492
 
 J1, J2, J3, J5, J6, J8, J9, J10, J11, J12, J13, J14, JP1, JP2 - Male Headers (various lengths): 
-* Amazon: https://www.amazon.com/gp/product/B07PKKY8BX/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B07PKKY8BX
 
 J4, U9, U11, U14 - Female Headers (various lengths):
-* Amazon: https://www.amazon.com/gp/product/B07CGGSDWF/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B07CGGSDWF
 
 U1, U2, U3, U4, U5, U6, U7, U8 - Low Profile Sockets: (you can just use the above female headers and print the taller case if you wish, these can be tough to get the male end into)
 * Mouser: https://www.mouser.com/ProductDetail/Mill-Max/801-93-036-10-012000?qs=WZRMhwwaLl%2F7W%252BkSMqBETQ%3D%3D
@@ -41,10 +41,10 @@ Header Multi Pack:
 * Amazon: https://www.amazon.com/Glarks-Straight-Connector-Assortment-Prototype/dp/B076GZXW3Z
 
 J7 - 40 Pin Raspberry Pi socket:
-* Amazon: https://www.amazon.com/gp/product/B00VGDUFK0/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B00VGDUFK0
 
 J15 - XT30 Male + Female:
-* Amazon: https://www.amazon.com/gp/product/B0875MBLNH/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B0875MBLNH
 
 LED1 - See Case section below:
 
@@ -65,7 +65,7 @@ U10: INA219 Current Sensor / Voltage Monitor:
 * Adafruit: https://www.adafruit.com/product/904
 
 U11: STM32 BPill - STM32F103C8T6:
-* Amazon: https://www.amazon.com/gp/product/B07VKSVM21/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B07VKSVM21
 
 U12: 5v Regulator: 
 * Pololu: https://www.pololu.com/product/3782
@@ -90,14 +90,14 @@ RX5808:
 * Ebay: https://www.ebay.com/itm/364213088802
 
 U1, U2, U3, U4, U5, U6, U7, U8 - Right Angle Headers: 
-* https://www.amazon.com/gp/product/B07M88GRHG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* https://www.amazon.com/gp/product/B07M88GRHG
 
 ***
 
 ### S32_BPill Case
 
 Copper Tape:
-* Amazon : https://www.amazon.com/gp/product/B0C1442K27/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon : https://www.amazon.com/gp/product/B0C1442K27
 
 Lid Magnets - 3/16" dia. x 1/32" thick:
 * K&J Magnetics: https://www.kjmagnetics.com/proddetail.asp?prod=D301-N52
@@ -106,10 +106,10 @@ Lid Magnets - 3/16" dia. x 1/8" thick:
 * K&J Magnetics: https://www.kjmagnetics.com/proddetail.asp?prod=D32-N52
 
 Flat Head M2.3/M2.6 screws: (I had trouble finding a multi pack with all the needed screws at their exact dimensions, if someone finds a better multi pack than these 2 please update this)
-* Amazon: https://www.amazon.com/gp/product/B09BB1SN6G/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B09BB1SN6G
 
 Pan Head M2/M2.3/M2.6:
-* Amazon: https://www.amazon.com/gp/product/B07ZH9GJWP/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B07ZH9GJWP
 
 On/Off Latching Button: (choose desired color, a metal version is below, choose one. The case prints a 16mm hole):
 * Adafruit: https://www.adafruit.com/search?q=16mm+Illuminated+Pushbutton+on%2Foff
@@ -121,16 +121,16 @@ Momentary Push Button 1A 250V:
 * Amazon: https://www.amazon.com/dp/B0752RMB7Q?psc=1&smid=A2O4FZXIRZDLHA&ref_=chk_typ_imgToDp
 
 LED1 - LED color of preference:
-* Amazon: https://www.amazon.com/gp/product/B073QMYKDM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B073QMYKDM
 
 LED Holder: 
-* Amazon: https://www.amazon.com/gp/product/B07D9JL55L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B07D9JL55L
 
 Wiring Harness / Jumper Wires Female to Female 8"  - (You can use these to save some time, cut off 1 end for the wiring harnesses, or use the below kit to make your own, note 8 inch is very long for the boot jumper, but a fine length for the button and LED harness)
 * Amazon: https://www.amazon.com/Thicker-Multicolored-Compatible-Arduino-Projects/dp/B0BNB75HVH/ref=sr_1_5?crid=39VHAMRHL6TW2&keywords=single+pin+%22female+to+female%22+pcb+jumper&qid=1689640838&sprefix=single+pin+female+to+female+pcb+jumper%2Caps%2C116&sr=8-5
 
 Make your own Jumper wire kit: (PITA but looks nicer having the exact lengths you need)
-* Amazon: https://www.amazon.com/gp/product/B07TB8QXMC/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B07TB8QXMC
 
 XT60 Bulkhead:
 * Amazon: https://www.amazon.com/XT60E-M-Mountable-Connector-Models-Multicopter/dp/B07YJMCDC3
@@ -139,9 +139,9 @@ XT60 Bulkhead:
 * ProgressiveRC: https://www.progressiverc.com/products/panel-mount-female-xt60-connectors-2-count
 
 40Pin Raspberry Pi Ribbon Cable - Female to Female:
-* Amazon: https://www.amazon.com/gp/product/B01H53OK5U/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B01H53OK5U
 
 40mm 5v Fans with black metal grille: 
-* Amazon: https://www.amazon.com/gp/product/B08R1CXGCJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B08R1CXGCJ
 
 
