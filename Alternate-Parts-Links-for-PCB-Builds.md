@@ -22,14 +22,12 @@ J1, J2, J3, J5, J6, J8, J9, J10, J11, J12, J13, J14, JP1, JP2 - Male Headers (va
 J4, U9, U11, U14 - Female Headers (various lengths):
 * Amazon: https://www.amazon.com/gp/product/B07CGGSDWF/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
-Mill-Max Low-Profile Sockets CONN RCPT 36POS 0.1 GOLD PCB 801-93-036-10-012000:
-* https://www.mouser.com/ProductDetail/Mill-Max/801-93-036-10-012000?qs=WZRMhwwaLl%2F7W%252BkSMqBETQ%3D%3D
-* https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/801-93-036-10-012000/265935
+U1, U2, U3, U4, U5, U6, U7, U8 - Low Profile Sockets: (you can just use the above female headers and print the taller case if you wish, these can be tough to get the male end into)
+* Mouser: https://www.mouser.com/ProductDetail/Mill-Max/801-93-036-10-012000?qs=WZRMhwwaLl%2F7W%252BkSMqBETQ%3D%3D
+* Digikey: https://www.digikey.com/en/products/detail/mill-max-manufacturing-corp/801-93-036-10-012000/265935
 
-Here's a kit that has a bunch of various-sized headers:
-
-Glarks 120Pcs 2.54mm Straight Single Row PCB Board Female Pin Header Socket Connector Strip Assortment Kit for Arduino Prototype Shield(Single Row)  $12.89
-* https://www.amazon.com/Glarks-Straight-Connector-Assortment-Prototype/dp/B076GZXW3Z
+Header Multi Pack:
+* Amazon: https://www.amazon.com/Glarks-Straight-Connector-Assortment-Prototype/dp/B076GZXW3Z
 
 J7 - 40 Pin Raspberry Pi socket:
 * Amazon: https://www.amazon.com/gp/product/B00VGDUFK0/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
@@ -52,9 +50,23 @@ RA1: Resistor Networks & Arrays 10pins 100Kohms Bussed:
 U9: Temp, Humidity, and Pressure Sensor:
 * Amazon: https://www.amazon.com/Onyehn-Temperature-Humidity-Barometric-Pressure/dp/B07KR24P6P/
 
+U10: INA219 Current Sensor / Voltage Monitor:
+* Adafruit: https://www.adafruit.com/product/904
 
+U11: STM32 BPill - STM32F103C8T6:
+* Amazon: https://www.amazon.com/gp/product/B07VKSVM21/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
+U12: 5v Regulator: 
+* Pololu: https://www.pololu.com/product/3782
 
+U13: 3.3v Regulator:
+* Pololu: https://www.pololu.com/product/2857
+
+U14: Real Time Clock - DS3231:
+* Adafruit: https://www.adafruit.com/product/4282
+
+U15: Real Time Clock Option 2 - DS3231: (only buy 1 RTC)
+* Adafruit: https://www.adafruit.com/product/3013
 
 
 ***
