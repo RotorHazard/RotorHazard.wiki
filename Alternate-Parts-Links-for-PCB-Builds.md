@@ -88,7 +88,7 @@ U1, U2, U3, U4, U5, U6, U7, U8 - Right Angle Headers:
 
 ***
 
-### Case
+### S32_BPill Case
 
 Copper Tape:
 * Amazon : https://www.amazon.com/gp/product/B0C1442K27/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
