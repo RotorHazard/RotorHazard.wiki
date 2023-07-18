@@ -1,4 +1,4 @@
-## As folks find alternate sources for parts for timer PCB builds, they can note them with links here
+## As folks find alternate sources for parts for timer builds, they can note them with links here
 
 ***
 
@@ -8,7 +8,7 @@
 ***
 
 ### Raspberry Pi 3b: (you can find these for ~$40-$60 on ebay if you're patient)
-* Ebay: https://www.ebay.com/sch/i.html?_from=R40&_trksid=p4432023.m570.l1313&_nkw=raspberry+pi+3b&_sacat=0
+* eBay: https://www.ebay.com/sch/i.html?_from=R40&_trksid=p4432023.m570.l1313&_nkw=raspberry+pi+3b&_sacat=0
 
 ***
 
@@ -17,11 +17,12 @@
 Main PCB:
 * Tiny's LEDS: https://tinysleds.com/products/rotorhazard-s32_bpill-main-pcb
 
-BZ1 - 12v Buzzer:
+BZ1 - 5v Buzzer:
 * Amazon: https://www.amazon.com/GFORTUN-Terminals-Electronic-Continuous-Industrial/dp/B0716FD838/ref=sr_1_1?keywords=12mm+buzzer&qid=1689488163&sr=8-1
+* eBay: https://www.ebay.com/itm/283973379265
 
 C1, C2 - Capacitor 0.1uF 50v X7R:
-* Ebay: https://www.ebay.com/itm/321879545278?hash=item4af18415be:g:i10AAOSwBt5ZJIOU&amdata=enc%3AAQAIAAAA4I4OZTY9%2BXPFTb14aU5M2Wo1eQ3tldkV6J9q3esF9S5ORF7IOx7IZJyiH3JLyQ7jRdBCY0q7ans0swqiFYpBvja%2FPKR3cSk1l1rsIQuojO78%2BZmvhP7zgeP0fb%2Fh%2BUAregTxzzjeUSqlMXWZ0VVxBBkn7ciJXcPMqDidk1rWNpuSdy5LeadoTWgvWxgNKO%2FWCbDb9rkNeSJJIQd2qFB75bmKQoW2rvcHEcoauHo%2FTA31eG4qBl6UT6gCSvmXliF2FJZ0ZFzJ6vfmFEMk%2FZbLHrgSonKPAA2FCWQDCuXvvFo9%7Ctkp%3ABk9SR6Kox-OsYg
+* eBay: https://www.ebay.com/itm/321879545278?hash=item4af18415be:g:i10AAOSwBt5ZJIOU&amdata=enc%3AAQAIAAAA4I4OZTY9%2BXPFTb14aU5M2Wo1eQ3tldkV6J9q3esF9S5ORF7IOx7IZJyiH3JLyQ7jRdBCY0q7ans0swqiFYpBvja%2FPKR3cSk1l1rsIQuojO78%2BZmvhP7zgeP0fb%2Fh%2BUAregTxzzjeUSqlMXWZ0VVxBBkn7ciJXcPMqDidk1rWNpuSdy5LeadoTWgvWxgNKO%2FWCbDb9rkNeSJJIQd2qFB75bmKQoW2rvcHEcoauHo%2FTA31eG4qBl6UT6gCSvmXliF2FJZ0ZFzJ6vfmFEMk%2FZbLHrgSonKPAA2FCWQDCuXvvFo9%7Ctkp%3ABk9SR6Kox-OsYg
 
 D1 - Axial 0.4 Diode:
 * Amazon: https://www.amazon.com/gp/product/B008UG1492/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
