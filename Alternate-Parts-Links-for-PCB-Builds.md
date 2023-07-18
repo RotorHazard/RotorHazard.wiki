@@ -128,7 +128,7 @@ LED Holder:
 Wiring Harness / Jumper Wires Female to Female 8"  - (You can use these to save some time, cut off 1 end for the wiring harnesses, or use the below kit to make your own, note 8 inch is very long for the boot jumper, but a fine length for the button and LED harness)
 * Amazon: https://www.amazon.com/Thicker-Multicolored-Compatible-Arduino-Projects/dp/B0BNB75HVH/ref=sr_1_5?crid=39VHAMRHL6TW2&keywords=single+pin+%22female+to+female%22+pcb+jumper&qid=1689640838&sprefix=single+pin+female+to+female+pcb+jumper%2Caps%2C116&sr=8-5
 
-Make your own Jumper wire kit:
+Make your own Jumper wire kit: (PITA but looks nicer having the exact lengths you need)
 * Amazon: https://www.amazon.com/gp/product/B07TB8QXMC/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
 XT60 Bulkhead:
