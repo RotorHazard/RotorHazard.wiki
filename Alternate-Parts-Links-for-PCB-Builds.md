@@ -93,11 +93,20 @@ Lid Magnets - 3/16" dia. x 1/32" thick:
 Lid Magnets - 3/16" dia. x 1/8" thick:
 * K&J Magnetics: https://www.kjmagnetics.com/proddetail.asp?prod=D32-N52
 
+Flat Head M2.3/M2.6 screws: (I had trouble finding a multi pack with all the needed screws at their exact dimensions, if someone finds a better multi pack than these 2 please update this)
+* Amazon: https://www.amazon.com/gp/product/B09BB1SN6G/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+Pan Head M2/M2.3/M2.6:
+* Amazon: https://www.amazon.com/gp/product/B07ZH9GJWP/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+On/Off Latching Push Button: (choose desired color):
+* Adafruit: https://www.adafruit.com/search?q=16mm+Illuminated+Pushbutton+on%2Foff
+
 LED1 - LED color of preference:
 * https://www.amazon.com/gp/product/B073QMYKDM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
-Panel Mount XT60:
-* https://www.amazon.com/XT60E-M-Mountable-Connector-Models-Multicopter/dp/B07YJMCDC3
-* https://www.ebay.com/itm/123806901378
-* https://www.readymaderc.com/products/details/xt-60-connector-panel-mount
-* https://www.progressiverc.com/products/panel-mount-female-xt60-connectors-2-count
+XT60 Bulkhead:
+* Amazon: https://www.amazon.com/XT60E-M-Mountable-Connector-Models-Multicopter/dp/B07YJMCDC3
+* Ebay: https://www.ebay.com/itm/123806901378
+* ReadymadeRC: https://www.readymaderc.com/products/details/xt-60-connector-panel-mount
+* ProgressiveRC: https://www.progressiverc.com/products/panel-mount-female-xt60-connectors-2-count
