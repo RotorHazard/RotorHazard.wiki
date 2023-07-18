@@ -22,7 +22,7 @@ BZ1 - 5V Active Buzzer:
 * eBay: https://www.ebay.com/itm/283973379265
 
 C1, C2 - Capacitor 0.1uF 50v X7R:
-* eBay: https://www.ebay.com/itm/321879545278?hash=item4af18415be:g:i10AAOSwBt5ZJIOU&amdata=enc%3AAQAIAAAA4I4OZTY9%2BXPFTb14aU5M2Wo1eQ3tldkV6J9q3esF9S5ORF7IOx7IZJyiH3JLyQ7jRdBCY0q7ans0swqiFYpBvja%2FPKR3cSk1l1rsIQuojO78%2BZmvhP7zgeP0fb%2Fh%2BUAregTxzzjeUSqlMXWZ0VVxBBkn7ciJXcPMqDidk1rWNpuSdy5LeadoTWgvWxgNKO%2FWCbDb9rkNeSJJIQd2qFB75bmKQoW2rvcHEcoauHo%2FTA31eG4qBl6UT6gCSvmXliF2FJZ0ZFzJ6vfmFEMk%2FZbLHrgSonKPAA2FCWQDCuXvvFo9%7Ctkp%3ABk9SR6Kox-OsYg
+* eBay: https://www.ebay.com/itm/321879545278
 
 D1 - Axial 0.4 Diode:
 * Amazon: https://www.amazon.com/gp/product/B008UG1492/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
