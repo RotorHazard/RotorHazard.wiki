@@ -46,6 +46,7 @@ J7 - 40-Pin Raspberry Pi socket:
 * Amazon: https://www.amazon.com/gp/product/B00VGDUFK0
 
 J15 - XT30 Male + Female:
+* eBay: https://www.ebay.com/itm/124262866326
 * Amazon: https://www.amazon.com/gp/product/B0875MBLNH
 
 LED1 - See Case section below:
