@@ -17,7 +17,7 @@
 Main PCB:
 * Tiny's LEDS: https://tinysleds.com/products/rotorhazard-s32_bpill-main-pcb
 
-BZ1 - 5v Buzzer:
+BZ1 - 5V Active Buzzer:
 * Amazon: https://www.amazon.com/GFORTUN-Terminals-Electronic-Continuous-Industrial/dp/B0716FD838/ref=sr_1_1?keywords=12mm+buzzer&qid=1689488163&sr=8-1
 * eBay: https://www.ebay.com/itm/283973379265
 
