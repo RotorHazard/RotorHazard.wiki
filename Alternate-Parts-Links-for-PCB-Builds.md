@@ -1,5 +1,8 @@
 ## As folks find alternate sources for parts for timer PCB builds, they can note them with links here
 
+### Raspberry Pi 3b: (you can find these for ~$40-$60 on ebay if you're patient)
+* Ebay: https://www.ebay.com/sch/i.html?_from=R40&_trksid=p4432023.m570.l1313&_nkw=raspberry+pi+3b&_sacat=0
+
 ***
 
 ### S32_BPill PCB
@@ -68,7 +71,6 @@ U14: Real Time Clock - DS3231:
 U15: Real Time Clock Option 2 - DS3231: (only buy 1 RTC)
 * Adafruit: https://www.adafruit.com/product/3013
 
-
 ***
 
 ### S32_BPill Node
@@ -81,6 +83,8 @@ RX5808:
 
 U1, U2, U3, U4, U5, U6, U7, U8 - Right Angle Headers: 
 * https://www.amazon.com/gp/product/B07M88GRHG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+***
 
 ### Case
 
@@ -128,3 +132,8 @@ XT60 Bulkhead:
 
 40Pin Raspberry Pi Ribbon Cable - Female to Female:
 * Amazon: https://www.amazon.com/gp/product/B01H53OK5U/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+40mm 5v Fans with black metal grille: 
+* Amazon: https://www.amazon.com/gp/product/B08R1CXGCJ/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+
