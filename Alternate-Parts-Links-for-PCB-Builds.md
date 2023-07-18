@@ -51,10 +51,10 @@ J15 - XT30 Male + Female:
 LED1 - See Case section below:
 
 R1, R2, R3 - Carbon Film Resistors 5% 1/4W:
-* Amazon: https://www.amazon.com/AUCHOICE-Resistors-Assortment-Electrical-Electronics/dp/B09PQMYKV4/ref=sr_1_2?keywords=carbon%2Bfilm%2Bresistors%2B5%25&qid=1689638059&sr=8-2&th=1
+* Amazon: https://www.amazon.com/AUCHOICE-Resistors-Assortment-Electrical-Electronics/dp/B09PQMYKV4
 
 R4, R5 - Metal Film Resistors 1/4w 1%:
-* Amazon: https://www.amazon.com/BOJACK-Resistor-Ohm-5-6M-Resistors-Assortment/dp/B07P3MFG5D/ref=sr_1_1?crid=2X7PJXNKURM8&keywords=metal+film+resistors+1%2F4w+1%25&qid=1689638444&s=industrial&sprefix=metal+film+resistors+1%2F4w+1%25%2Cindustrial%2C94&sr=1-1
+* Amazon: https://www.amazon.com/BOJACK-Resistor-Ohm-5-6M-Resistors-Assortment/dp/B07P3MFG5D
 
 RA1: Resistor Networks & Arrays 10pins 100Kohms Bussed:
 * eBay: L101C104 9 BUSSED 100K RESISTOR ARRAY NETWORK W/COMMON 10 SIP (Qty 5): https://www.ebay.com/itm/312509260481
