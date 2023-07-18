@@ -26,6 +26,7 @@ C1, C2 - Capacitor 0.1uF 50v X7R:
 
 D1 - Axial 0.4 Diode:
 * Amazon: https://www.amazon.com/gp/product/B008UG1492
+* eBay: https://www.ebay.com/itm/124619885737
 
 J1, J2, J3, J5, J6, J8, J9, J10, J11, J12, J13, J14, JP1, JP2 - Male Headers (various lengths): 
 * Amazon: https://www.amazon.com/gp/product/B07PKKY8BX
