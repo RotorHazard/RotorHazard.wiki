@@ -70,6 +70,7 @@ U10: INA219 Current Sensor / Voltage Monitor:
 * Adafruit: https://www.adafruit.com/product/904
 
 U11: STM32 BPill - STM32F103C8T6:
+* eBay: https://www.ebay.com/sch/i.html?_nkw=STM32F103C8T6+Blue+Pill
 * Amazon: https://www.amazon.com/gp/product/B07VKSVM21
 
 U12: 5v Regulator: 
