@@ -105,14 +105,26 @@ On/Off Latching Button: (choose desired color, a metal version is below, choose 
 On/Off Metal Latching Button: 
 * Adafruit: https://www.adafruit.com/search?q=Rugged+Metal+On%2FOff+Switch+16mm
 
+Momentary Push Button 1A 250V:
+* Amazon: https://www.amazon.com/dp/B0752RMB7Q?psc=1&smid=A2O4FZXIRZDLHA&ref_=chk_typ_imgToDp
+
 LED1 - LED color of preference:
 * Amazon: https://www.amazon.com/gp/product/B073QMYKDM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
 LED Holder: 
 * Amazon: https://www.amazon.com/gp/product/B07D9JL55L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
+Wiring Harness / Jumper Wires Female to Female 8"  - (You can use these to save some time, cut off 1 end for the wiring harnesses, or use the below kit to make your own, note 8 inch is very long for the boot jumper, but a fine length for the button and LED harness)
+* Amazon: https://www.amazon.com/Thicker-Multicolored-Compatible-Arduino-Projects/dp/B0BNB75HVH/ref=sr_1_5?crid=39VHAMRHL6TW2&keywords=single+pin+%22female+to+female%22+pcb+jumper&qid=1689640838&sprefix=single+pin+female+to+female+pcb+jumper%2Caps%2C116&sr=8-5
+
+Make your own Jumper wire kit:
+* Amazon: https://www.amazon.com/gp/product/B07TB8QXMC/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
 XT60 Bulkhead:
 * Amazon: https://www.amazon.com/XT60E-M-Mountable-Connector-Models-Multicopter/dp/B07YJMCDC3
 * Ebay: https://www.ebay.com/itm/123806901378
 * ReadymadeRC: https://www.readymaderc.com/products/details/xt-60-connector-panel-mount
 * ProgressiveRC: https://www.progressiverc.com/products/panel-mount-female-xt60-connectors-2-count
+
+40Pin Raspberry Pi Ribbon Cable - Female to Female:
+* Amazon: https://www.amazon.com/gp/product/B01H53OK5U/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
