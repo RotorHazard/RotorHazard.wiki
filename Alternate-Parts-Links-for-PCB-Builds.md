@@ -84,6 +84,15 @@ U1, U2, U3, U4, U5, U6, U7, U8 - Right Angle Headers:
 
 ### Case
 
+Copper Tape:
+* Amazon : https://www.amazon.com/gp/product/B0C1442K27/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+Lid Magnets - 3/16" dia. x 1/32" thick:
+* K&J Magnetics: https://www.kjmagnetics.com/proddetail.asp?prod=D301-N52
+
+Lid Magnets - 3/16" dia. x 1/8" thick:
+* K&J Magnetics: https://www.kjmagnetics.com/proddetail.asp?prod=D32-N52
+
 LED1 - LED color of preference:
 * https://www.amazon.com/gp/product/B073QMYKDM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
