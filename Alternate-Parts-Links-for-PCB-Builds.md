@@ -99,11 +99,17 @@ Flat Head M2.3/M2.6 screws: (I had trouble finding a multi pack with all the nee
 Pan Head M2/M2.3/M2.6:
 * Amazon: https://www.amazon.com/gp/product/B07ZH9GJWP/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
-On/Off Latching Push Button: (choose desired color):
+On/Off Latching Button: (choose desired color, a metal version is below, choose one. The case prints a 16mm hole):
 * Adafruit: https://www.adafruit.com/search?q=16mm+Illuminated+Pushbutton+on%2Foff
 
+On/Off Metal Latching Button: 
+* Adafruit: https://www.adafruit.com/search?q=Rugged+Metal+On%2FOff+Switch+16mm
+
 LED1 - LED color of preference:
-* https://www.amazon.com/gp/product/B073QMYKDM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+* Amazon: https://www.amazon.com/gp/product/B073QMYKDM/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+LED Holder: 
+* Amazon: https://www.amazon.com/gp/product/B07D9JL55L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
 
 XT60 Bulkhead:
 * Amazon: https://www.amazon.com/XT60E-M-Mountable-Connector-Models-Multicopter/dp/B07YJMCDC3
