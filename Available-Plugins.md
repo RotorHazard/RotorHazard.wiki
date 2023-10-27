@@ -5,6 +5,7 @@ Connect with 3rd party services to download race setup and upload results.
 
 * [FPVScores](https://fpvscores.com) by JesseFPV
 * [MultiGP Toolkit](https://github.com/i-am-grub/MultiGP_Toolkit) by GRUBBY
+* [RH CLoudLink](https://rhcloudlink.com/) by Viki Baarathi
 
 
 ## OSD and VRx Control
