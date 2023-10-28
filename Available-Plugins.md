@@ -3,28 +3,29 @@ RotorHazard can be extended with plugins to add features and functionality. See 
 ## Race Management Services
 Connect with 3rd party services to download race setup and upload results.
 
-* [FPVScores](https://fpvscores.com) by JesseFPV
-* [MultiGP Toolkit](https://github.com/i-am-grub/MultiGP_Toolkit) by GRUBBY
-* [RH CLoudLink](https://rhcloudlink.com/) by Viki Baarathi
+* [FPVScores](https://fpvscores.com) by [JesseFPV](https://github.com/Dutch-Drone-Racing/)
+* [MultiGP Toolkit](https://github.com/i-am-grub/MultiGP_Toolkit) by [GRUBBY](https://github.com/i-am-grub)
+* [RHCLoudLink](https://rhcloudlink.com/) by Viki Baarathi <br />Instant pilot grouping, channel changes, ranking and tournament bracket visualization platform
 
 
 ## OSD and VRx Control
 Connect with video receivers to display lap times and gaps on pilots' OSD.
 
-* [ELRS Backpack (HDZero)](https://github.com/i-am-grub/VRxC_ELRS) by GRUBBY
-* [TBS Fusion](https://github.com/RotorHazard/VRxC-Fusion) by Hazard with TBS
-* [ClearView 2.0](https://github.com/RotorHazard/VRxC-ClearView2) by Hazard with RyanF
+* [ELRS Backpack (HDZero)](https://github.com/i-am-grub/VRxC_ELRS) by [GRUBBY](https://github.com/i-am-grub)
+* [ESP-NOW (ELRS/HDZero)](https://github.com/cruwaller/RotorHazard-VRxC-espnow) by [PeHo](https://github.com/cruwaller/)
+* [TBS Fusion](https://github.com/RotorHazard/VRxC-Fusion) by Hazard and [TBS](https://www.team-blacksheep.com/) <br />OSD integration with TBS Fusion module
+* [ClearView 2.0](https://github.com/RotorHazard/VRxC-ClearView2) by [Hazard](https://github.com/HazardCreative) and [RyanF](https://github.com/ryaniftron/) <br />OSD integration and receiver status for ClearView2.0 with CVCM
 
 
 ## Class Ranking
 Additional methods to rank performance of pilots within classes.
 
-* [Best of % Rounds](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-Percentage) by Hazard
-* [Last Heat Points](https://github.com/HazardCreative/RotorHazard-Class-Rank-Heat-Points) by Hazard
-* [Best X Laps](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-X-Laps) by Hazard
+* [Best of % Rounds](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-Percentage) by [Hazard](https://github.com/HazardCreative) <br />Ranks pilots using the top [x]% of rounds in the class
+* [Last Heat Points](https://github.com/HazardCreative/RotorHazard-Class-Rank-Heat-Points) by [Hazard](https://github.com/HazardCreative) <br />Ranks pilots based on points earned in all rounds in a heat, with later heats ranked higher than earlier
+* [Best X Laps](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-X-Laps) by [Hazard](https://github.com/HazardCreative) <br />Ranks pilots based on top [x] laps in the class
 
 
 ## Utilities
 Extend communications functionality for external systems.
 
-* [Send UDP Message](https://github.com/Dutch-Drone-Racing/RH-Plugin-EventAction-UDP-Message) by JesseFPV
+* [Send UDP Message](https://github.com/Dutch-Drone-Racing/RH-Plugin-EventAction-UDP-Message) by [JesseFPV](https://github.com/Dutch-Drone-Racing/)
