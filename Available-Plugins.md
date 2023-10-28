@@ -5,7 +5,7 @@ Connect with 3rd party services to download race setup and upload results.
 
 * [FPVScores](https://fpvscores.com) by [JesseFPV](https://github.com/Dutch-Drone-Racing/)
 * [MultiGP Toolkit](https://github.com/i-am-grub/MultiGP_Toolkit) by [GRUBBY](https://github.com/i-am-grub)
-* [RHCLoudLink](https://rhcloudlink.com/) by Viki Baarathi <br />Instant pilot grouping, channel changes, ranking and tournament bracket visualization platform
+* [RHCLoudLink](https://rhcloudlink.com/) by [Viki (Barracuda) Baarathi](https://github.com/vikibaarathi) <br />Instant pilot grouping, channel changes, ranking and tournament bracket visualization platform
 
 
 ## OSD and VRx Control
