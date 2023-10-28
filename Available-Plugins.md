@@ -11,7 +11,7 @@ Connect with 3rd party services to download race setup and upload results.
 ## OSD and VRx Control
 Connect with video receivers to display lap times and gaps on pilots' OSD.
 
-* [ERLS (HDZero)](https://github.com/i-am-grub/VRxC_ELRS) by GRUBBY
+* [ELRS Backpack (HDZero)](https://github.com/i-am-grub/VRxC_ELRS) by GRUBBY
 * [TBS Fusion](https://github.com/RotorHazard/VRxC-Fusion) by Hazard with TBS
 * [ClearView 2.0](https://github.com/RotorHazard/VRxC-ClearView2) by Hazard with RyanF
 
