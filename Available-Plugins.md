@@ -3,8 +3,8 @@ RotorHazard can be extended with plugins to add features and functionality. See 
 ## Race Management Services
 Connect with 3rd party services to download race setup and upload results.
 
-* [FPVScores](https://fpvscores.com) by [JesseFPV](https://github.com/Dutch-Drone-Racing/)
-* [MultiGP Toolkit](https://github.com/i-am-grub/MultiGP_Toolkit) by [GRUBBY](https://github.com/i-am-grub) <br />Import pilots and races. Export results
+* [FPVScores](https://fpvscores.com) by [JesseFPV](https://github.com/Dutch-Drone-Racing/) <br />Cloud platform for RotorHazard results: timing, ranks and pilot profiles
+* [MultiGP Toolkit](https://github.com/i-am-grub/MultiGP_Toolkit) by [GRUBBY](https://github.com/i-am-grub) <br />Import pilots and races; export results
 * [RHCLoudLink](https://rhcloudlink.com/) by [Viki (Barracuda) Baarathi](https://github.com/vikibaarathi) <br />Instant pilot grouping, channel changes, ranking and tournament bracket visualization platform
 
 
@@ -20,12 +20,12 @@ Connect with video receivers to display lap times and gaps on pilots' OSD.
 ## Class Ranking
 Additional methods to rank performance of pilots within classes.
 
-* [Best of % Rounds](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-Percentage) by [Hazard](https://github.com/HazardCreative) <br />Ranks pilots using the top [x]% of rounds in the class
-* [Last Heat Points](https://github.com/HazardCreative/RotorHazard-Class-Rank-Heat-Points) by [Hazard](https://github.com/HazardCreative) <br />Ranks pilots based on points earned in all rounds in a heat, with later heats ranked higher than earlier
-* [Best X Laps](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-X-Laps) by [Hazard](https://github.com/HazardCreative) <br />Ranks pilots based on top [x] laps in the class
+* [Best of % Rounds](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-Percentage) by [Hazard](https://github.com/HazardCreative) <br />Rank pilots using the top [x]% of rounds in the class
+* [Last Heat Points](https://github.com/HazardCreative/RotorHazard-Class-Rank-Heat-Points) by [Hazard](https://github.com/HazardCreative) <br />Rank pilots based on points earned in all rounds in a heat, with later heats ranked higher than earlier
+* [Best X Laps](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-X-Laps) by [Hazard](https://github.com/HazardCreative) <br />Rank pilots based on top [x] laps in the class
 
 
 ## Utilities
 Extend communications functionality for external systems.
 
-* [Send UDP Message](https://github.com/Dutch-Drone-Racing/RH-Plugin-EventAction-UDP-Message) by [JesseFPV](https://github.com/Dutch-Drone-Racing/)
+* [Send UDP Message](https://github.com/Dutch-Drone-Racing/RH-Plugin-EventAction-UDP-Message) by [JesseFPV](https://github.com/Dutch-Drone-Racing/) <br />Send UDP messages over network with Event Actions
