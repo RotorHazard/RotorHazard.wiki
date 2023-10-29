@@ -28,4 +28,5 @@ Additional methods to rank performance of pilots within classes.
 ## Utilities
 Extend communications functionality for external systems.
 
+* [OBS Websocks](https://github.com/Aaronsss/Rotorhazard-OBS-Websocks-Plugin) by [Aaron Smith](https://github.com/Aaronsss) <br />Change scenes and set recordings in OBS based on timer events
 * [Send UDP Message](https://github.com/Dutch-Drone-Racing/RH-Plugin-EventAction-UDP-Message) by [JesseFPV](https://github.com/Dutch-Drone-Racing/) <br />Send UDP messages over network with Event Actions
