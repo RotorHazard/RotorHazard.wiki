@@ -3,7 +3,7 @@ RotorHazard can be extended with plugins to add features and functionality. See 
 ## Race Management Services
 Connect with 3rd party services to download race setup and upload results.
 
-* [FPVScores](https://fpvscores.com) by [JesseFPV](https://github.com/Dutch-Drone-Racing/) <br />Cloud platform for RotorHazard results: timing, ranks and pilot profiles
+* [FPVScores](https://github.com/FPVScores/FPVScores) by [JesseFPV](https://github.com/Dutch-Drone-Racing/) <br />Cloud platform for RotorHazard results: timing, ranks and pilot profiles
 * [MultiGP Toolkit](https://github.com/i-am-grub/MultiGP_Toolkit) by [GRUBBY](https://github.com/i-am-grub) <br />Import pilots and races; export results
 * [RHCLoudLink](https://rhcloudlink.com/) by [Viki (Barracuda) Baarathi](https://github.com/vikibaarathi) <br />Instant pilot grouping, channel changes, ranking and tournament bracket visualization platform
 
