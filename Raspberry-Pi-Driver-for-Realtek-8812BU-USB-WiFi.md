@@ -27,4 +27,4 @@ The alternate fix is to configure the OS to run in 32-bit mode by adding "arm_64
 
 See [here](https://raspberrypi.stackexchange.com/questions/6974/how-can-i-determine-which-os-image-i-am-running) for how to determine what version of OS your Pi is running.  If the output of the "uname -a" command contains "aarch64" then you are running the 64-bit version.
 
-Update 2:  It's best to do "sudo sh remove-driver.sh" before doing an OS upgrade.  If getting "Error! DKMS tree already contains:..." when attempting to reinstall the driver after an OS upgrade (and "sudo sh remove-driver.sh" doesn't help), try removing the "/var/lib/dkms/rtl88x2bu" directory.
+Update 2:  If the driver is installed, it's best to do "sudo sh remove-driver.sh" before doing an OS upgrade, and then repeat the driver installation after the upgrade.  If getting "Error! DKMS tree already contains:..." when attempting to reinstall the driver after an OS upgrade (and "sudo sh remove-driver.sh" doesn't help), try removing the "/var/lib/dkms/rtl88x2bu" directory.
