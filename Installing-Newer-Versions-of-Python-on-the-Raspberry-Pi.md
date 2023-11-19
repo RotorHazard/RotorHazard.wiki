@@ -1,4 +1,4 @@
-At the time of this writing (Jan 2021), the default Raspberry Pi OS installs Python v3.7 (as the version for the 'python3' command).  Newer versions of python can be installed (for development and testing purposes), but they need to be compiled from the source code.  See [this doc](http://www.rotorhazard.com/files/python/Python3.8onRaspberryPi.txt) for the commands I used to build Python v3.8.7 and v3.9.1 on the Pi.
+On older versions of the Raspberry Pi OS (before "Bullseye"), the available version of 'python3' is Python v3.7.  Newer versions of python can be installed, but they need to be compiled from the source code.  See [this doc](http://www.rotorhazard.com/files/python/Python3.8onRaspberryPi.txt) for the commands I used to build Python v3.8.7 and v3.9.1 on the Pi.
 
 The main caveat is that the build can take 20+ minutes to complete.  I've posted my post-build directories, so a faster way to install these versions is to download my builds and then run "sudo make altinstall" to install them, like this:
 
@@ -36,4 +36,4 @@ sudo rm /usr/bin/pip
 sudo ln -s /usr/local/bin/pip3.9 /usr/bin/pip
 ```
 
-Note that to run RotorHazard on these versions you'll need to repeat the installation of the requirements using the 'pip' command for the specific version of Python (i.e., `sudo pip3.8 install -r requirements.txt` or `sudo pip3.9 install -r requirements.txt`), and use the specific version of Python to run the server (i.e., `python3.8 server.py` or  `python3.9 server.py`).
+Note that to run RotorHazard on these versions you'll need to repeat the installation of the requirements using the 'pip' command.  If you have not made the new Python version be the default then you need to install the requirements with commands like `sudo pip3.8 install -r requirements.txt` or `sudo pip3.9 install -r requirements.txt`, and use the specific version of Python to run the server (i.e., `python3.8 server.py` or  `python3.9 server.py`).
