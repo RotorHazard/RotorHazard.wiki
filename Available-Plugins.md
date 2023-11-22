@@ -11,7 +11,7 @@ Connect with 3rd party services to download race setup and upload results.
 ## OSD and VRx Control
 Connect with video receivers to display lap times and gaps on pilots' OSD.
 
-* [ELRS Backpack](https://github.com/i-am-grub/VRxC_ELRS) by [GRUBBY](https://github.com/i-am-grub) <br />OSD integration for eligible devices (HDZero), start race through your transmitter, configure pilots' VTx
+* [ELRS Backpack](https://github.com/i-am-grub/VRxC_ELRS) by [GRUBBY](https://github.com/i-am-grub) <br />OSD integration for eligible devices (currently HDZero), control races through your transmitter
 * [ESP-NOW (ELRS/HDZero)](https://github.com/cruwaller/RotorHazard-VRxC-espnow) by [PeHo](https://github.com/cruwaller/)
 * [TBS Fusion](https://github.com/RotorHazard/VRxC-Fusion) by [Hazard](https://github.com/HazardCreative) and [TBS](https://www.team-blacksheep.com/) <br />OSD integration with TBS Fusion module
 * [ClearView 2.0](https://github.com/RotorHazard/VRxC-ClearView2) by [Hazard](https://github.com/HazardCreative) and [RyanF](https://github.com/ryaniftron/) <br />OSD integration and receiver status for ClearView2.0 with CVCM
