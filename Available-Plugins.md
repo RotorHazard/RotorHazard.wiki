@@ -1,6 +1,7 @@
 RotorHazard can be extended with plugins to add features and functionality. See [plugins](https://github.com/RotorHazard/RotorHazard/blob/main/doc/Plugins.md) for details on installing and running.
 
 ## Race Management Services
+
 Connect with 3rd party services to download race setup and upload results.
 
 * [FPVScores](https://github.com/FPVScores/FPVScores) by [JesseFPV](https://github.com/Dutch-Drone-Racing/) <br />Cloud platform for RotorHazard results: timing, ranks and pilot profiles
@@ -9,6 +10,7 @@ Connect with 3rd party services to download race setup and upload results.
 
 
 ## OSD and VRx Control
+
 Connect with video receivers to display lap times and gaps on pilots' OSD.
 
 * [ELRS Backpack](https://github.com/i-am-grub/VRxC_ELRS) by [GRUBBY](https://github.com/i-am-grub) <br />OSD integration for eligible devices (currently HDZero), control races through your transmitter
@@ -18,6 +20,7 @@ Connect with video receivers to display lap times and gaps on pilots' OSD.
 
 
 ## Class Ranking
+
 Additional methods to rank performance of pilots within classes.
 
 * [Best of % Rounds](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-Percentage) by [Hazard](https://github.com/HazardCreative) <br />Rank pilots using the top [x]% of rounds in the class
@@ -26,6 +29,7 @@ Additional methods to rank performance of pilots within classes.
 
 
 ## Utilities
+
 Extend communications functionality for external systems.
 
 * [OBS Websocks](https://github.com/Aaronsss/Rotorhazard-OBS-Websocks-Plugin) by [Aaron Smith](https://github.com/Aaronsss) <br />Change scenes and set recordings in OBS based on timer events
@@ -34,6 +38,13 @@ Extend communications functionality for external systems.
 * [Idle Race Handler](https://github.com/HazardCreative/RotorHazard-Idle-Race_Handler) by [Hazard](https://github.com/HazardCreative) <br />Stops, saves, or restarts a race when no passes have arrived in [x] seconds
 
 ## LED Effects
+
 Additional effects to display on connected LED strips and panels
 
-* [Callsign Image](https://github.com/HazardCreative/RotorHazard-LED-Callsign-Image) by [Hazard](https://github.com/HazardCreative) <br />Displays [callsign].png on connected LED panel.
+* [Callsign Image](https://github.com/HazardCreative/RotorHazard-LED-Callsign-Image) by [Hazard](https://github.com/HazardCreative) <br />Displays [callsign].png on connected LED panel
+
+## Streaming and Overlays
+
+Additional designed stream overlays to use in OBS
+
+* [Stream Overlays](https://github.com/dutchdronesquad/rh-stream-overlays) by [Klaas Schoute](https://github.com/dutchdronesquad) <br /> Adding new stream overlays to RotorHazard
