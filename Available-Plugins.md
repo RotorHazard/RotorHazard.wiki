@@ -42,6 +42,7 @@ Extend communications functionality for external systems.
 Additional effects to display on connected LED strips and panels
 
 * [Callsign Image](https://github.com/HazardCreative/RotorHazard-LED-Callsign-Image) by [Hazard](https://github.com/HazardCreative) <br />Displays [callsign].png on connected LED panel
+* [WLED](https://github.com/dutchdronesquad/rh-wled) by [Klaas Schoute](https://github.com/dutchdronesquad) <br />Integrate a WLED device (WS2812B Matrix panel) with RotorHazard for light signing
 
 ## Streaming and Overlays
 
