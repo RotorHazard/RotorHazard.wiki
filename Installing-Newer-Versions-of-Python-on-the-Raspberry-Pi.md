@@ -37,3 +37,20 @@ sudo ln -s /usr/local/bin/pip3.9 /usr/bin/pip
 ```
 
 Note that to run RotorHazard on these versions you'll need to repeat the installation of the requirements using the 'pip' command.  If you have not made the new Python version be the default then you'll need to install the requirements with commands like `sudo pip3.8 install -r requirements.txt` or `sudo pip3.9 install -r requirements.txt`, and use the specific version of Python to run the server (i.e., `python3.8 server.py` or  `python3.9 server.py`).
+
+Update: For Python 3.12.1:
+```
+wget http://www.rotorhazard.com/files/python/python-3.12.1_etRPiBuild_20231211.tar.gz
+tar -xzf python-3.12.1_etRPiBuild_20231211.tar.gz
+cd python-3.12.1
+sudo make altinstall
+```
+To verify the installation, run:  `python3.12 --version`
+
+To make it the default version of Python, enter these commands:
+```
+sudo rm /usr/bin/python
+sudo ln -s /usr/local/bin/python3.12 /usr/bin/python
+sudo rm /usr/bin/pip
+sudo ln -s /usr/local/bin/pip3.12 /usr/bin/pip
+```
