@@ -38,6 +38,8 @@ sudo ln -s /usr/local/bin/pip3.9 /usr/bin/pip
 
 Note that to run RotorHazard on these versions you'll need to repeat the installation of the requirements using the 'pip' command.  If you have not made the new Python version be the default then you'll need to install the requirements with commands like `sudo pip3.8 install -r requirements.txt` or `sudo pip3.9 install -r requirements.txt`, and use the specific version of Python to run the server (i.e., `python3.8 server.py` or  `python3.9 server.py`).
 
+The builds were done on Raspberry Pi OS 32-bit.
+
 ***
 
 **Update:** For Python 3.12.1:
