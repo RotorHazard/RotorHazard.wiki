@@ -46,7 +46,7 @@ The builds were done on Raspberry Pi OS 32-bit.
 ```
 wget http://www.rotorhazard.com/files/python/python-3.12.1_etRPiBuild_20231211.tar.gz
 tar -xzf python-3.12.1_etRPiBuild_20231211.tar.gz
-cd python-3.12.1
+cd Python-3.12.1
 sudo make altinstall
 ```
 To verify the installation, run:  `python3.12 --version`
