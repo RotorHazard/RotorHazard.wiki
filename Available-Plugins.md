@@ -27,6 +27,7 @@ Additional methods to rank performance of pilots within classes.
 * [Best of % Rounds](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-Percentage) by [Hazard](https://github.com/HazardCreative) <br />Rank pilots using the top [x]% of rounds in the class
 * [Last Heat Points](https://github.com/HazardCreative/RotorHazard-Class-Rank-Heat-Points) by [Hazard](https://github.com/HazardCreative) <br />Rank pilots based on points earned in all rounds in a heat, with later heats ranked higher than earlier
 * [Best X Laps](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-X-Laps) by [Hazard](https://github.com/HazardCreative) <br />Rank pilots based on top [x] laps in the class
+* [Cumulative Points per Heat](https://github.com/Aaronsss/cumulative-points-per-heat-RH-plugin) by [Aaron Smith](https://github.com/Aaronsss) <br />Rank pilots based on their points per heat with a tie break of laps then total time
 
 
 ## Utilities
