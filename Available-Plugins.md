@@ -4,6 +4,7 @@ RotorHazard can be extended with plugins to add features and functionality. See 
 
 Connect with 3rd party services to download race setup and upload results.
 
+** [Next](https://github.com/gvotteler/next-rotorhazard-plugin) by [Gunther](https://github.com/gvotteler) <br />Plugin for Next Platform
 * [FPVScores Sync](https://github.com/FPVScores/FPVScores-Sync) by [JesseFPV](https://github.com/JesseFPV) <br />Cloud platform for RotorHazard results: timing, ranks and pilot profiles
 * [MultiGP Toolkit](https://github.com/i-am-grub/MultiGP_Toolkit) by [GRUBBY](https://github.com/i-am-grub) <br />MultiGP RaceSync connector for RotorHazard
 * [RHCLoudLink](https://rhcloudlink.com/) by [Viki (Barracuda) Baarathi](https://github.com/vikibaarathi) <br />Instant pilot grouping, channel changes, ranking and tournament bracket visualization platform
