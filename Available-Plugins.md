@@ -53,7 +53,8 @@ Additional effects to display on connected LED strips and panels
 
 ## Streaming and Overlays
 
-Additional designed stream overlays to use in OBS
+Additional designed stream overlays to use in OBS or other streaming tools
 
 * [Stream Overlays](https://github.com/dutchdronesquad/rh-stream-overlays) by [Klaas Schoute](https://github.com/dutchdronesquad) <br /> Adding new stream overlays to RotorHazard
 * [DDR Overlays](https://github.com/Dutch-Drone-Racing/RH-Plugin-Overlays) by [JesseFPV](https://github.com/JesseFPV) <br /> Adding new stream overlays to RotorHazard including ladders and results.
+* [YouTube Chapters](https://github.com/dutchdronesquad/rh-youtube-chapters) by [Klaas Schoute](https://github.com/dutchdronesquad) <br />Generates a YouTube chapters list for when you want to upload a video of your race livestream.
