@@ -31,6 +31,7 @@ Additional methods to rank performance of pilots within classes.
 * [Last Heat Points](https://github.com/HazardCreative/RotorHazard-Class-Rank-Heat-Points) by [Hazard](https://github.com/HazardCreative) <br />Rank pilots based on points earned in all rounds in a heat, with later heats ranked higher than earlier
 * [Best X Laps](https://github.com/HazardCreative/RotorHazard-Class-Rank-Best-X-Laps) by [Hazard](https://github.com/HazardCreative) <br />Rank pilots based on top [x] laps in the class
 * [Cumulative Points per Heat](https://github.com/Aaronsss/cumulative-points-per-heat-RH-plugin) by [Aaron Smith](https://github.com/Aaronsss) <br />Rank pilots based on their points per heat with a tie break of laps then total time
+* [Brackets](https://github.com/FiorixF1/RotorHazard-Class-Rank-Brackets) by [FiorixF1](https://github.com/FiorixF1) <br /> Rank pilots according to the result of single and double elimination brackets used in FAI and MultiGP
 
 
 ## Utilities
