@@ -62,6 +62,6 @@ Additional designed stream overlays to use in OBS or other streaming tools
 
 ## After flight statistics
 
-Plugins and services to see how it was on data
+Plugins and services to see how it gone on data
 
 * [Results Plot](https://github.com/jrwrodgers/rh_rplots) by [jrwrodgers](https://github.com/jrwrodgers) <br /> This plugin to produces a statistical plot of the race event lap times per pilot
