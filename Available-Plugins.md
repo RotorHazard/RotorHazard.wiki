@@ -43,6 +43,7 @@ Extend communications functionality for external systems.
 * [Sensor monitor](https://github.com/Aaronsss/RH-sensor-monitor) by [Aaron Smith](https://github.com/Aaronsss) <br />Set warnings and and alarms for attached sensors such as voltage
 * [Idle Race Handler](https://github.com/HazardCreative/RotorHazard-Idle-Race_Handler) by [Hazard](https://github.com/HazardCreative) <br />Stops, saves, or restarts a race when no passes have arrived in [x] seconds
 * [Settings Restore](https://github.com/Aaronsss/RH-Settings-Restore) by [Aaron Smith](https://github.com/Aaronsss) <br />Loads a default database to the server at boot up. This is useful if you share your timer with your club and want it in a known state when you turn it on
+* [Velocidrone RotorHazard](https://github.com/vikibaarathi/rh-velocidrone) by [Viki (Barracuda) Baarathi](https://github.com/vikibaarathi) <br />Manage Velocidrone trainings and events.
 ## LED Effects
 
 Additional effects to display on connected LED strips and panels
