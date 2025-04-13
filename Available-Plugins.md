@@ -10,6 +10,7 @@ Connect with 3rd party services to download race setup and upload results.
 * [RHCLoudLink](https://rhcloudlink.com/) by [Viki (Barracuda) Baarathi](https://github.com/vikibaarathi) <br />Instant pilot grouping, channel changes, ranking and tournament bracket visualization platform
 * [Google Pilot Import Plugin](https://github.com/Barracuda-Technologies/rh-google-pilot-import) by [Viki (Barracuda) Baarathi](https://github.com/vikibaarathi) <br />Import pilot information from Google Sheets or Google Forms directly into RotorHazard
 * [CSV Pilot Importer](https://github.com/L1cardo/RH-Pilot-CSV-Importer) by [L1cardo](https://github.com/L1cardo) <br />Import pilot information and heats from a local CSV, a remote CSV or IFPV.co.uk
+* [Telegram Notifications](https://github.com/UpPilot/rh_telegram_export/) by [Alexey](https://github.com/UpPilot) <br />Every Heat results appear on telegram chat!
 
 
 
