@@ -69,4 +69,4 @@ Additional designed stream overlays to use in OBS or other streaming tools
 Plugins and services to see how it gone on data
 
 * [Results Plot](https://github.com/jrwrodgers/event_plots) by [jrwrodgers](https://github.com/jrwrodgers) <br /> This plugin to produces a statistical plot of the race event lap times per pilot
-* [Race results viewer](http://rh-export.online/index_en.html) by BeeHolder <br /> Export JSON Friendly results from RH and upload to website form. Now you can scroll on all your race results and compare different pilots achievements.
+* [Race results viewer](https://github.com/SharikovStepan/RH-Results-Viewer) by [SharikovStepan](https://github.com/SharikovStepan) <br /> Export JSON Friendly results from RH and upload to website form. Now you can scroll on all your race results and compare different pilots achievements.
