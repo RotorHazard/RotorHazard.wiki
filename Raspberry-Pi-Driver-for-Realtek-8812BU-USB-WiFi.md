@@ -5,6 +5,10 @@ https://www.ebay.com/itm/383287842207
 
 ![Realtek8812BUs](https://github.com/RotorHazard/RotorHazard/assets/3822131/83575609-dca8-4e46-a55e-e37454262016)
 
+**Update:** With newer versions of Raspberry Pi OS ("Bookworm" with Linux kernel 6.12 or later) it is no longer necessary to install an additional driver, the [Realtek-8812BU-based dongles](https://www.ebay.com/itm/383287842207) should just work.  If you're using an older version of the OS, see the notes below.
+
+***
+
 To get it to work well with the Raspberry Pi, install the driver found here:
 
 GitHub - morrownr / 88x2bu-20210702<br>
