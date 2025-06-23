@@ -9,7 +9,7 @@ https://www.ebay.com/itm/383287842207
 
 ***
 
-To get it to work well with the Raspberry Pi, install the driver found here:
+To get it to work well with the Raspberry Pi (if using an older version of the RPi OS), install the driver found here:
 
 GitHub - morrownr / 88x2bu-20210702<br>
 https://github.com/morrownr/88x2bu-20210702
