@@ -1,5 +1,9 @@
 RotorHazard can be extended with plugins to add features and functionality. See [plugins](https://github.com/RotorHazard/RotorHazard/blob/main/doc/Plugins.md) for details on installing and running.
 
+> [!Warning]
+> This page is no longer maintained and will eventually be removed. Plugins are now listed and can be installed within RotorHazard itself using the _Community Plugins_ feature. For more information, visit [Community Plugins Documentation](https://rotorhazard.github.io/community-plugins/).
+
+
 ## Race Management Services
 
 Connect with 3rd party services to download race setup and upload results.
