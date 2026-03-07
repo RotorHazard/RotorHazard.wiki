@@ -45,6 +45,7 @@ Additional methods to rank performance of pilots within classes.
 Extend communications functionality for external systems.
 
 * [OBS Websocks](https://github.com/Aaronsss/Rotorhazard-OBS-Websocks-Plugin) by [Aaron Smith](https://github.com/Aaronsss) <br />Change scenes and set recordings in OBS based on timer events
+* [OBS Websocks](https://github.com/pamjesus/RotorHazard-OBS-Websocks-Control-Plugin) by [pamjesus](https://github.com/pamjesus) <br />This system allows RotorHazard to communicate to OBS Studio video application and control the video remotely
 * [Send UDP Message](https://github.com/Dutch-Drone-Racing/RH-Plugin-EventAction-UDP-Message) by [JesseFPV](https://github.com/Dutch-Drone-Racing/) <br />Send UDP messages over network with Event Actions
 * [Sensor monitor](https://github.com/Aaronsss/RH-sensor-monitor) by [Aaron Smith](https://github.com/Aaronsss) <br />Set warnings and and alarms for attached sensors such as voltage
 * [Idle Race Handler](https://github.com/HazardCreative/RotorHazard-Idle-Race_Handler) by [Hazard](https://github.com/HazardCreative) <br />Stops, saves, or restarts a race when no passes have arrived in [x] seconds
